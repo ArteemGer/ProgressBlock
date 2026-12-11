@@ -20,7 +20,7 @@ body {
   align-items: center;
   gap: 40px;
   width: 100vw;
-  height: 100vh;
+  height: 100dvh;
 }
 
 .control-panel {
@@ -37,6 +37,7 @@ body {
   text-align: center;
   transition: outline ease-in-out 0.3s;
   outline: 2px solid white;
+  font-size: 16px;
 }
 
 .length-panel input:focus {
