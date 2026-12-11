@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ProgressBlock</title>
+    <style>
+      @import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+    </style>
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/progress.css" />
+    <script defer src="./js/progress.js"></script>
+    <script defer src="./js/script.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <div class="progress-block">
+        <svg viewBox="0 0 100 100">
+          <circle
+            fill="transparent"
+            stroke-width="7"
+            stroke="#CFE2FF"
+            cx="50"
+            cy="50"
+            r="42"
+          />
+          <circle
+            class="progress-circle"
+            fill="transparent"
+            stroke-width="7"
+            stroke="#005BFF"
+            stroke-linecap="round"
+            stroke-dasharray="0 264"
+            transform="rotate(-90 50 50)"
+            cx="50"
+            cy="50"
+            r="42"
+          />
+        </svg>
+      </div>
+      <div class="control-panel">
+        <div class="length-panel">
+          <input id="length" type="number" min="0" max="100" value="0" />
+          <label for="length">Value</label>
+        </div>
+        <div class="animation-panel">
+          <input id="animation" type="checkbox" />
+          <label for="animation">Animate</label>
+        </div>
+        <div class="isHidden-panel">
+          <input id="isHidden" type="checkbox" />
+          <label for="isHidden">Hide</label>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
